@@ -31,7 +31,7 @@ window.MB_MAP = {
     { name: 'A failed colony', x: 40, y: 845, page: 'cosmology.html#shape', note: 'Another settlement beyond the Boundary, abandoned after Umbrasol came for it.' }
   ],
   wells: [
-    { x: 1170, y: 152, note: 'The well that holds Skyhold aloft.' },
+    { x: 1170, y: 152, note: 'The well that holds Skyhold aloft. The islands sit on its outskirts, where the mutation is mild.' },
     { x: 300, y: 560, note: 'A ley line well, guarded by Kenanism.' },
     { x: 960, y: 655, note: 'The wellspring at the heart of Kenanism.' },
     { x: 1100, y: 935, note: 'A ley line well, guarded by Kenanism.' }

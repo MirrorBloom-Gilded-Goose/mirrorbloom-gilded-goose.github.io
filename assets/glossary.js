@@ -31,7 +31,7 @@
     [['Vaelgard'], 'A small warrior kingdom with a frost affinity, where everyone trains as a warrior first.', 'world.html#vaelgard', 23],
     [['Kelvarion'], 'The kingdom that flooded out the invaders in the Great Umbrasol Siege, and is still owed for it.', 'world.html#kelvarion'],
     [['Ironpeak'], 'An empire of only the original ten races on the third continent, founded by the elf Von Iron, who is still alive.', 'world.html#ironpeak', 'new'],
-    [['Stillhedge'], 'A name some use for the third continent, closed off and low on magic.', 'world.html#third-continent'],
+    [['Stillhedge'], 'The third continent, closed off and low on magic, home only to the original ten races.', 'world.html#third-continent'],
     [['Skyhold Dominion', 'Skyhold'], 'Fifteen islands held up in the sky by one shared ley line well.', 'world.html#skyhold'],
     [['Umbral Crown'], 'The second continent, and part of Solance despite the name.', 'world.html#umbral-crown'],
     [['Solmarch'], 'The first continent, home to the Everlast, Yenfin and Kenanism.', 'world.html#solmarch'],
