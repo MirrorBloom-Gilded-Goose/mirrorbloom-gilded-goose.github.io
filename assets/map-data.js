@@ -15,7 +15,7 @@ window.MB_MAP = {
     { name: 'Ironpeak', x: 1020, y: 815, page: 'world.html#ironpeak', note: 'The mountain empire of the original ten races.' },
     { name: 'Starfall', x: 1170, y: 870, page: 'world.html#third-continent', note: 'The third continent.' },
     { name: 'Lysandra', x: 905, y: 900, page: 'world.html#third-continent', note: 'The third continent.' },
-    { name: 'The Skyhold Dominion', x: 1170, y: 120, page: 'world.html#skyhold', note: 'Fifteen islands held aloft by one ley well.' },
+    { name: 'The Skyhold Dominion', x: 945, y: 342, page: 'skyhold.html', note: 'The hub of the world: fifteen islands held aloft by one ley well.' },
     { name: 'The Deepmarch Collective', x: 1080, y: 690, page: 'world.html#deep-kingdoms', note: 'A tunnel kingdom beneath the sea.', deep: true },
     { name: 'The Abyssal Thrones', x: 700, y: 935, page: 'world.html#deep-kingdoms', note: 'A tunnel kingdom beneath the sea.', deep: true },
     { name: 'The Tidebound Kingdoms', x: 1390, y: 740, page: 'world.html#deep-kingdoms', note: 'A tunnel kingdom beneath the sea.', deep: true }
@@ -31,7 +31,7 @@ window.MB_MAP = {
     { name: 'A failed colony', x: 40, y: 845, page: 'cosmology.html#shape', note: 'Another settlement beyond the Boundary, abandoned after Umbrasol came for it.' }
   ],
   wells: [
-    { x: 1170, y: 152, note: 'The well that holds Skyhold aloft. The islands sit on its outskirts, where the mutation is mild.' },
+    { x: 945, y: 374, note: 'The well that holds Skyhold aloft. The islands sit on its outskirts, where the mutation is mild.' },
     { x: 300, y: 560, note: 'A ley line well, guarded by Kenanism.' },
     { x: 960, y: 655, note: 'The wellspring at the heart of Kenanism.' },
     { x: 1100, y: 935, note: 'A ley line well, guarded by Kenanism.' }

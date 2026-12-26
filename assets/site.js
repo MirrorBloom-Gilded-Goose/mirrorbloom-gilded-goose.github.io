@@ -55,7 +55,7 @@
         ['Magic', 'magic.html'], ['The Kinds of Magic', 'magic-types.html'], ['The Sleeping Meadows', 'meadow.html'], ['The Knowledge Iceberg', 'iceberg.html'], ['Timeline', 'timeline.html'] ] },
       { part: 'The World', note: 'Nations, roads and orders', items: [
         ['The Thirteen Nations', 'world.html'], ['The Map', 'map.html'], ['The Shining Everlast', 'empires.html'],
-        ['Life in the Everlast', 'everlast.html'], ['The Kenanism Empire', 'kenanism.html'], ['The Yenfin Empire', 'yenfin.html'],
+        ['Life in the Everlast', 'everlast.html'], ['The Kenanism Empire', 'kenanism.html'], ['The Yenfin Empire', 'yenfin.html'], ['The Skyhold Dominion', 'skyhold.html'],
         ['Roads, Skies & Tunnels', 'travel.html'], ['Orders & Institutions', 'orders.html'] ] },
       { part: 'The Gilded Goose', note: 'The guild and the serial', items: [
         ['The Guild', 'gilded-goose.html'], ['Crockett', 'crockett.html'], ['Cherry', 'cherry.html'], ['Will', 'will.html'],
